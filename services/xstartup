@@ -1,7 +1,0 @@
-#!/bin/sh
-# Install to ~/.vnc/xstartup and make executable: chmod +x ~/.vnc/xstartup
-# Starts a clean XFCE session inside the virtual display.
-unset SESSION_MANAGER
-unset DBUS_SESSION_BUS_ADDRESS
-exec startxfce4
-
